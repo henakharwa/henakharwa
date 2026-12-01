@@ -17,8 +17,10 @@ _Coursework:_ Artificial Intelligence, Machine Learning, Big Data Analytics, Clo
 **Stevens Institute of Technology — Research Assistant**  
 _April 2025 – Present | Hoboken, New Jersey, United States_
 
-- Developing an AI-driven compliance monitoring modules using Python and TensorFlow, extracting policy-relevant features from regulatory texts and integrating them into the AI Compliance system’s pipeline to automate identification of potential violations.  
-- Conducted rigorous evaluation and validation studies, designing test cases and leveraging statistical analysis to measure model precision and recall, leading to a 30% improvement in accurate detection of non-compliant outputs and streamlined reporting workflows.
+• Raised compliance anomaly-detection precision to 96% from 81% BERT baseline across 10K regulatory documents by engineering retrieval-augmented pipelines
+• Minimized hallucinations to 10% on domain-specific compliance queries by fine-tuning Llama-3 8B leveraging LoRA adapters with RAG-grounded generation
+• Scaled processing to 500K+ documents monthly at sub-200ms p95 latency by architecting event-driven AWS Lambda/S3/EC2 high-throughput ingestion pipelines
+• Improved retrieval precision 22% over dense-only search by integrating Knowledge Graph entity-relationship links into hybrid FAISS/Pinecone vector retrieval
 
 **Dhyey Technologies — AI/ML Intern**  
 _Jan 2024 – June 2024 | Vadodara, Gujarat, India_
