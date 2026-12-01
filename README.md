@@ -39,9 +39,10 @@ _Jan 2024 – June 2024 | Vadodara, Gujarat, India_
 **Charotar University of Science and Technology — Machine Learning Intern**  
 _May 2023 – July 2023 | Anand, Gujarat, India_
 
-- Engineered hybrid recommender combining collaborative/content-based filtering using TensorFlow, Kafka, ETL pipelines (PostgreSQL), and deep learning (PyTorch, CuBLAS) to cut misclassification by 25%.  
-- Optimized recommendation algorithms for e-commerce platforms (Amazon), boosting user engagement 20% and conversion rates 5% via personalized suggestions and rigorous model evaluation.
-
+- Elevated production-model accuracy from 58% to 81% while shortening training duration 30% through architectural retuning and mixed-precision TensorFlow
+- Increased semantic document-retrieval MRR@10 by 25% over TF-IDF baselines by fine-tuning BERT embeddings on 50K domain-specific engineering documents
+- Decreased inference latency 35% across 2K+ requests/day by migrating synchronous inference-serving pipelines to asynchronous FastAPI on Azure Containers
+- Accelerated model deployments from 3-day to 5-hour cycles by automating end-to-end ONNX-based GitHub Actions/Azure ML CI/CD release-automation pipelines
 **Enlighten Infosystems — ML and Python Intern**  
 _May 2022 – July 2022 | Vadodara, Gujarat, India_
 
